@@ -20,13 +20,13 @@ S06's data logger lost its GPS time synchronisation after a battery went flat on
 
 **Flag: S05 GPS coordinate mismatch (`action = keep`)**
 
-The GPS NMEA file for S05 (Eastside Rec Centre) consistently reports a latitude of 39.754°N — which is exactly the latitude recorded in `stations.csv` for the neighbouring station S04 (Foothills Community Garden), 20.4 km away. This triggered an automatic coordinate-mismatch flag.
+The GPS NMEA file for S05 (Eastside Rec Centre) consistently reports a latitude of 39.754°N — exactly S04’s `stations.csv` latitude — while longitude (−104.8957) still matches S05. The horizontal mismatch is about 20.45 km and triggered a coordinate-mismatch flag.
 
 *Evidence supporting "GPS is wrong / stations.csv is correct":*
-The GPS elevation (1 634–1 652 m) matches S05's metadata elevation of 1 644 m, not S04's elevation of 1 763 m. It is physically implausible for a GPS receiver to report the correct altitude but a latitude 20 km away; this pattern fits a data-preparation error (S04's latitude pasted into S05's NMEA file).
+GPS median elevation (1 644 m) matches S05’s metadata elevation of 1 644 m, not S04’s 1 763 m. Correct height with S04’s latitude pasted in fits a data-preparation error better than a 20 km mis-install.
 
 *Evidence supporting "GPS is correct / station is in the wrong place":*
-The GPS fix is marked valid (status = A) across all 1 146 records with tight scatter (< 100 m). If the GPS unit is genuinely at that position, the installation sheet could simply be wrong.
+The GPS fix is marked valid (status = A) across all 1 146 records with tight scatter. If the receiver is genuinely there, the installation sheet could be wrong.
 
 *The one piece of information that would resolve this:* A photograph taken at the S05 installation site showing the physical GPS unit next to a recognisable landmark, or a fresh on-site GPS reading.
 
