@@ -34,9 +34,9 @@ The GPS fix is marked valid (status = A) across all 1 146 records with tight sca
 
 ## 3. AI Tool Mistakes
 
-> **[PLACEHOLDER — Complete this section yourself]**
->
-> Review your own AI chat sessions (saved in `ai_logs/`) and identify 1–2 instances where the AI gave a plausible-sounding but incorrect interpretation of the data. Quote the exact AI output and explain how you discovered the error (e.g., by cross-checking against the maintenance log, the raw data, or a peer station). Do not invent examples. If you did not use an AI tool or cannot find a verifiable error, write "No verified AI error found during this assignment."
+No verified AI error found during this assignment.
+
+`ai_logs/` was left empty on purpose, so there is no exported transcript to quote from. Inventing a mistake or fabricating a quotation would break the brief, so this section stays honest rather than padded.
 
 ---
 
