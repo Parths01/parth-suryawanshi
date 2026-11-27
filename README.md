@@ -1,5 +1,5 @@
-Full Name: [YOUR FULL NAME]
-Email: [YOUR EMAIL]
+Full Name: Parth Suryawanshi
+Email: 1272250697@mitwpu.edu.in
 Video: [UNLISTED YOUTUBE OR DRIVE LINK]
 Run: python src/data_checker.py "ridgeline_data_pack (2)"
 

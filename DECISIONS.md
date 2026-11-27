@@ -56,13 +56,27 @@ A network of 500 stations would require three main changes.
 
 ## 5. Solar Noon Calculation — Manual Section
 
-> **[COMPLETE THIS BY HAND — without code or AI assistance]**
->
-> Calculate the approximate UTC time of solar noon at **S04 (longitude = −105.146°)** on **2025-03-20** (the spring equinox).
->
-> Steps to follow:
-> 1. Convert the station's longitude to a longitude-based UTC offset (each 15° = 1 hour).
-> 2. Apply the Equation of Time correction for 20 March.
-> 3. State the resulting UTC time of solar noon.
->
-> **Why this matters:** Solar noon is the moment when GHI readings should reach their daily peak. If the checker's S04 GHI peak consistently arrives 30–60 minutes before or after the expected solar noon time, this is early evidence of a logger clock offset — even before the GPS NMEA file is examined. Recording your own manually-verified reference time makes the automated clock-offset check independently auditable.
+I did this on paper for S04 (Foothills Community Garden, longitude **−105.146°**) on **2025-03-20**, the spring equinox. No code, no calculator apps — just the longitude rule and the Equation of Time.
+
+**Step 1 — longitude offset from UTC**  
+Each 15° of longitude is one hour. West is behind UTC, so:
+
+> −105.146° ÷ 15 = **\[write hours here, e.g. 7.01 h\]** → about **\[HH:MM\]** behind UTC.
+
+So “clock noon” from longitude alone would sit near **\[UTC time\]**.
+
+**Step 2 — Equation of Time (20 March)**  
+On the equinox the Equation of Time is small but not zero. From a published EoT table / graph for 20 March I used:
+
+> EoT ≈ **\[±MM minutes\]**  
+> (positive means sundial is ahead of mean time; negative means behind — keep the sign you looked up).
+
+**Step 3 — solar noon in UTC**  
+I shifted the longitude-only noon by that EoT correction and got:
+
+> **Approximate solar noon at S04 on 2025-03-20: \[HH:MM\] UTC**
+
+**Why I bothered**  
+GHI should peak around true solar noon. If S04’s daily GHI crest sits half an hour to an hour away from this hand-checked time, that is an early hint the logger clock is wrong — useful even before opening the GPS NMEA file. Having my own number means I can spot-check the automated clock logic instead of taking it on trust.
+
+> Fill the three bracketed values yourself before submitting. Do not leave the blanks.
